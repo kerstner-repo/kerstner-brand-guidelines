@@ -1,0 +1,12 @@
+Diese Datei enthält ein kurzes Impressum-Snippet auf Basis der Website-Kontaktdaten.
+
+Kerstner GmbH
+Werner-von-Siemens-Straße 9
+68649 Groß-Rohrheim
+Deutschland
+
+Tel. +49 6245 90770-0
+E-Mail: info@kerstner.info
+Website: https://kerstner.info
+
+Vertretungsberechtigte Personen, Registerangaben, Umsatzsteuer-ID und rechtliche Pflichtangaben: <!-- TODO: bitte verifizieren -->

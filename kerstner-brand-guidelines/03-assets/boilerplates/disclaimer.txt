@@ -1,0 +1,5 @@
+Diese Datei enthält einen kurzen Disclaimer-Baustein für Entwürfe und ungeprüfte Unterlagen.
+
+Alle technischen Angaben, Lieferzeiten und Ausstattungsumfänge sind projektbezogen zu prüfen und gelten erst nach schriftlicher Bestätigung durch Kerstner GmbH verbindlich.
+
+Unklare oder noch nicht bestätigte Angaben bitte mit TODO: bitte verifizieren markieren.

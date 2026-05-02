@@ -1,0 +1,48 @@
+Diese Datei beschreibt die Standard-E-Mail-Signatur für Kerstner-Geschäftsmails.
+
+Zweck und Einsatz
+Für alle ausgehenden Kerstner-Geschäftsmails nutzen. Die Signatur bleibt schlicht, ohne Markdown und ohne grafische Pflichtbestandteile, damit sie in Outlook und Gmail sauber funktioniert.
+
+Pflichtelemente
+Name und Funktion
+Kerstner GmbH
+Werner-von-Siemens-Straße 9
+68649 Groß-Rohrheim
+Telefon
+E-Mail
+Website
+Hinweis "Teil der Lamberet Gruppe", wenn inhaltlich passend
+
+Verbotene Elemente
+Keine Markdown-Formatierung.
+Keine eingebetteten Bilder als Pflicht.
+Keine langen Rechtstexte im Erstkontakt.
+Keine erfundenen Claims.
+
+Positiv-Beispiel
+
+Mit freundlichen Grüßen
+
+Max Mustermann
+Vertrieb
+
+Kerstner GmbH
+Werner-von-Siemens-Straße 9
+68649 Groß-Rohrheim
+Tel. +49 6245 90770-0
+info@kerstner.info
+https://kerstner.info
+
+Teil der Lamberet Gruppe
+
+Negativ-Beispiel
+
+LG Max
+DER BESTE KÜHLTRANSPORTER-ANBIETER!!!
+**Jetzt kaufen**
+
+Warum falsch: falsche Tonalität, Superlativ, Markdown-Bold und kein vollständiger Absender.
+
+Copy-Paste-Prompt
+
+Schreibe eine Kerstner-E-Mail-Signatur als plain prose ohne Markdown. Nutze Name, Funktion, Kerstner GmbH, Werner-von-Siemens-Straße 9, 68649 Groß-Rohrheim, Telefon, E-Mail, Website und optional "Teil der Lamberet Gruppe". Keine Superlative und keine eingebetteten Bilder.
